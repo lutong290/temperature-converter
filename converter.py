@@ -1,7 +1,5 @@
 """Temperature conversion utilities."""
 
-import os
-
 ABSOLUTE_ZERO_C = -273.15
 
 
